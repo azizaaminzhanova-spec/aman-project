@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fffdfc;
+  color: #5a4a4a;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: linear-gradient(135deg, #ffeaea, #fff5f9, #f9fff5);
+  animation: fadeIn 1.2s ease;
+}
+
+.logo {
+  width: 160px;
+  filter: drop-shadow(0 5px 15px rgba(0,0,0,0.2));
+}
+
+h1 {
+  font-size: 42px;
+  margin-top: 20px;
+  color: #ba8c8c;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #a08585;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 28px;
+  background: #d7a3a8;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #c18a90;
+  transform: scale(1.05);
+}
+
+/* ГАЛЕРЕЯ */
+.gallery-section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.gallery {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.gallery img, .gallery .video {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.gallery img:hover,
+.gallery .video:hover {
+  transform: scale(1.03);
+}
+
+/* FORM */
+.bron-section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+#bron-form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea, select {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #e1c1c1;
+}
+
+.file {
+  background: #f6eeee;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade { animation: fadeIn 1.4s ease; }
+.animate-slide { animation: fadeIn 1.7s ease; }
+.animate-slide-delayed { animation: fadeIn 2.1s ease; }
+.animate-pop {
+  animation: fadeIn 2.5s ease;
+  animation-timing-function: cubic-bezier(.68,-0.55,.27,1.55);
+}
+.logo-circle {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    border: 4px solid rgba(255, 180, 180, 0.4);
+    background: white;
+    padding: 10px;
+    animation: fadeIn 1.5s ease;
+}

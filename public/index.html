@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="kz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The AMAN Project – Той агенттігі</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- HERO БӨЛІМ — ТИТУЛКА -->
+<header class="hero">
+    <img src="https://i.pinimg.com/736x/64/f2/52/64f252fb172c3cb11815b77bd1b765e6.jpg" class="logo-circle animate-fade" alt="AMAN Logo">
+
+    <h1 class="animate-slide">THE AMAN PROJECT</h1>
+    <p class="subtitle animate-slide-delayed">
+      Нәзік. Әсем. Арнайы Сіз үшін жасалған сәнді той агенттігі.
+    </p>
+
+    <a href="#bron" class="btn animate-pop">Брондау</a>
+</header>
+
+
+  <!-- ГАЛЕРЕЯ (СЕН ЖІБЕРГЕН ФОТО/ВИДЕО) -->
+  <section class="gallery-section">
+    <h2>Біздің жұмыстар (суреттердің үстін басыңыз видеомыз қосылады!)</h2>
+
+    <div class="gallery">
+
+  <!-- 3 -->
+  <a href="https://www.pinterest.com/pin/1014998834790117068/" target="_blank">
+    <img src="https://i.pinimg.com/736x/c3/9d/8f/c39d8f81590b4ab75eccad3cf5365ca8.jpg" alt="Video 1">
+  </a>
+
+  <!-- 4 -->
+  <a href="https://www.pinterest.com/pin/1014998834790117057/" target="_blank">
+    <img src="https://i.pinimg.com/736x/9f/6c/d1/9f6cd15fc1c81f4e306f4c737a63795f.jpg" alt="Video 2">
+  </a>
+
+  <!-- 5 -->
+  <a href="https://www.pinterest.com/pin/1014998834790117073/" target="_blank">
+    <img src="https://i.pinimg.com/736x/0d/2f/c2/0d2fc27cabc8bd21b4b5c26597ee562d.jpg" alt="Video 3">
+  </a>
+
+  <!-- 6 -->
+  <a href="https://www.pinterest.com/pin/1014998834790117080/" target="_blank">
+    <img src="https://i.pinimg.com/736x/fe/bd/db/febddbbc524753a1954526755257ff1c.jpg" alt="Video 4">
+  </a>
+
+  <!-- 7 -->
+  <a href="https://www.pinterest.com/pin/1014998834790117086/" target="_blank">
+    <img src="https://i.pinimg.com/736x/76/57/71/7657712576c70be76132babfe7a53f6a.jpg" alt="Video 5">
+  </a>
+
+  <!-- 8 -->
+  <a href="https://www.pinterest.com/pin/1014998834790117094/" target="_blank">
+    <img src="https://i.pinimg.com/736x/5b/68/0d/5b680d08268970c4a06b70e69983fd09.jpg" alt="Video 6">
+  </a>
+
+  <!-- 9 -->
+  <a href="https://www.pinterest.com/pin/1014998834790117102/" target="_blank">
+    <img src="https://i.pinimg.com/736x/7d/cd/f3/7dcdf3fdc2ffc8430a00cc086e755356.jpg" alt="Video 7">
+  </a>
+
+  <!-- 10 -->
+  <a href="https://www.pinterest.com/pin/1014998834790117107/" target="_blank">
+    <img src="https://i.pinimg.com/736x/5b/68/0d/5b680d08268970c4a06b70e69983fd09.jpg" alt="Video 8">
+  </a>
+
+  <!-- 11 -->
+  <a href="https://www.pinterest.com/pin/1014998834790117113/" target="_blank">
+    <img src="https://i.pinimg.com/736x/a3/84/46/a38446e7b978952b3f3841ff780b2d8f.jpg" alt="Video 9">
+  </a>
+
+
+</div>
+  </section>
+
+
+  <!-- БРОНДАУ БӨЛІМІ -->
+  <section id="bron" class="bron-section">
+    <h2>Брондау формасы</h2>
+
+    <form id="bron-form">
+      <input name="aty" placeholder="Аты-жөні" required>
+      <input name="telefon" placeholder="Телефон" required>
+      <input name="email" placeholder="Email">
+
+      <select name="qyzmet" required>
+        <option value="">Қызметті таңдаңыз</option>
+        <option>Толық той ұйымдастыру</option>
+        <option>Сәндеу және декор</option>
+        <option>Фото/Видео түсірілім</option>
+        <option>Event толық қызмет</option>
+      </select>
+
+      <textarea name="suraq" placeholder="Қосымша ақпарат..."></textarea>
+
+      <label class="file">
+        Фото/видео қосу
+        <input type="file" name="file">
+      </label>
+
+      <button class="btn" type="submit">Жіберу</button>
+      <p id="msg"></p>
+    </form>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
